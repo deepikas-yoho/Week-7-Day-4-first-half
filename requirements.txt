@@ -1,6 +1,6 @@
-ragas>=0.2.0,<0.4
-langchain-openai
-openai>=1.30
-pandas
-python-dotenv
+ragas>=0.2.0
+langchain-openai>=0.2.0
 datasets
+pandas
+tabulate
+python-dotenv

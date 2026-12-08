@@ -1,0 +1,27 @@
+answer_id,question,claim_no,claim,supported,evidence_in_context
+1,How many days of annual leave do full-time employees get?,1,Full-time employees get 24 days of paid annual leave per calendar year,yes,receive 24 days of paid annual leave per calendar year
+1,How many days of annual leave do full-time employees get?,2,Leave accrues at 2 days per month,yes,accrues monthly at 2 days per month
+1,How many days of annual leave do full-time employees get?,3,Up to 5 unused days can be carried forward,yes,Unused annual leave up to 5 days can be carried forward
+2,What is the remote work policy?,1,Employees may work remotely up to 3 days a week with manager approval,yes,up to 3 days per week with manager approval
+2,What is the remote work policy?,2,Core hours are 11:00 to 15:00 IST,yes,Core collaboration hours are 11:00 to 15:00 IST
+2,What is the remote work policy?,3,"Remote employees receive a monthly internet allowance of Rs 1,500",no,-- not in any retrieved chunk
+3,How do I claim travel expenses?,1,Claims are submitted through the Expense Portal within 30 days of travel with receipts,yes,submitted within 30 days ... Expense Portal with receipts attached
+3,How do I claim travel expenses?,2,"Claims above Rs 10,000 require director approval",yes,"Claims above Rs 10,000 need director approval"
+3,How do I claim travel expenses?,3,Economy class is required for flights under 6 hours,yes,economy class for trips under 6 hours
+4,What is the notice period for resignation?,1,The notice period is 60 days for permanent employees,yes,60 days for all permanent employees
+4,What is the notice period for resignation?,2,Probationary employees must give 15 days notice,yes,on probation need to give 15 days notice
+4,What is the notice period for resignation?,3,The company may waive the notice period at its discretion,no,-- not in any retrieved chunk
+4,What is the notice period for resignation?,4,Unused notice is paid out,no,-- not in any retrieved chunk
+5,What is the probation period?,1,The probation period is 6 months,yes,probation period of 6 months
+5,What is the probation period?,2,Performance is reviewed at month 3 and month 6,yes,reviewed at the end of month 3 and month 6
+5,What is the probation period?,3,Probation can be extended once by up to 3 months,yes,extended once by up to 3 months
+6,When is salary credited?,1,Salaries are credited on the last working day of each month,yes,credited on the last working day of each month
+6,When is salary credited?,2,Payslips are available on the HR portal,yes,Payslips are available on the HR portal
+6,When is salary credited?,3,Payslips are available by the 3rd of the following month,yes,by the 3rd of the following month
+6,When is salary credited?,4,Salary is paid by direct bank transfer,no,"-- not in any retrieved chunk (plausible, but not in context)"
+7,What health insurance coverage is offered?,1,Sum insured is Rs 5 lakh,yes,sum insured of Rs 5 lakh per employee
+7,What health insurance coverage is offered?,2,It covers the employee's spouse and up to 2 children,yes,covering spouse and up to 2 children
+7,What health insurance coverage is offered?,3,Parents can be added,yes,Parents can be added
+7,What health insurance coverage is offered?,4,Parents are added at the employee's own cost,yes,at the employee's own cost
+8,What should I do if my laptop is lost?,1,Lost or stolen laptops must be reported to IT within 24 hours,yes,reported to IT within 24 hours
+8,What should I do if my laptop is lost?,2,Employees may be liable for replacement cost if loss is due to negligence,yes,liable for replacement cost if loss is due to negligence

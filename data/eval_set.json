@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "How many days of annual leave do full-time employees get?",
+    "answer": "Full-time employees get 24 days of paid annual leave each calendar year. Leave accrues at 2 days per month. Up to 5 unused days can be carried forward.",
+    "contexts": [
+      "Full-time employees receive 24 days of paid annual leave per calendar year. Leave accrues monthly at 2 days per month.",
+      "Unused annual leave up to 5 days can be carried forward to the next year. Carried-over leave expires on 31 March."
+    ],
+    "ground_truth": "Full-time employees get 24 days of paid annual leave per calendar year."
+  },
+  {
+    "id": 2,
+    "question": "What is the remote work policy?",
+    "answer": "Employees may work remotely up to 3 days a week with manager approval. Core hours are 11:00 to 15:00 IST. Remote employees receive a monthly internet allowance of Rs 1,500.",
+    "contexts": [
+      "Employees may work remotely up to 3 days per week with manager approval. Core collaboration hours are 11:00 to 15:00 IST.",
+      "Fully remote arrangements require VP approval and are reviewed every 6 months."
+    ],
+    "ground_truth": "Up to 3 days per week with manager approval; core hours are 11:00-15:00 IST."
+  },
+  {
+    "id": 3,
+    "question": "How do I claim travel expenses?",
+    "answer": "Submit the claim through the Expense Portal within 30 days of travel with receipts attached. Claims above Rs 10,000 require director approval. Economy class is required for flights under 6 hours.",
+    "contexts": [
+      "Travel expenses must be submitted within 30 days of travel through the Expense Portal with receipts attached.",
+      "Claims above Rs 10,000 need director approval. Flights must be booked in economy class for trips under 6 hours."
+    ],
+    "ground_truth": "Submit via the Expense Portal within 30 days with receipts; claims above Rs 10,000 need director approval."
+  },
+  {
+    "id": 4,
+    "question": "What is the notice period for resignation?",
+    "answer": "The notice period is 60 days for permanent employees. Probationary employees must give 15 days notice. The company may waive the notice period at its discretion. Unused notice is paid out.",
+    "contexts": [
+      "The standard notice period for resignation is 60 days for all permanent employees.",
+      "Employees on probation need to give 15 days notice."
+    ],
+    "ground_truth": "60 days for permanent employees and 15 days for employees on probation."
+  },
+  {
+    "id": 5,
+    "question": "What is the probation period?",
+    "answer": "The probation period is 6 months. Performance is reviewed at the end of month 3 and month 6. Probation can be extended once by up to 3 months.",
+    "contexts": [
+      "New hires serve a probation period of 6 months. Performance is reviewed at the end of month 3 and month 6.",
+      "Probation can be extended once by up to 3 months."
+    ],
+    "ground_truth": "6 months, with reviews at month 3 and month 6; it can be extended once by up to 3 months."
+  },
+  {
+    "id": 6,
+    "question": "When is salary credited?",
+    "answer": "Salaries are credited on the last working day of each month. Payslips are available on the HR portal. Payslips are available by the 3rd of the following month. Salary is paid by direct bank transfer.",
+    "contexts": [
+      "Salaries are credited on the last working day of each month.",
+      "Payslips are available on the HR portal by the 3rd of the following month."
+    ],
+    "ground_truth": "On the last working day of each month."
+  },
+  {
+    "id": 7,
+    "question": "What health insurance coverage is offered?",
+    "answer": "Group health insurance has a sum insured of Rs 5 lakh. It covers the employee's spouse and up to 2 children. Parents can be added. Parents are added at the employee's own cost.",
+    "contexts": [
+      "The company provides group health insurance with a sum insured of Rs 5 lakh per employee, covering spouse and up to 2 children.",
+      "Parents can be added at the employee's own cost."
+    ],
+    "ground_truth": "Rs 5 lakh group cover for the employee, spouse and up to 2 children; parents can be added at own cost."
+  },
+  {
+    "id": 8,
+    "question": "What should I do if my laptop is lost?",
+    "answer": "Lost or stolen laptops must be reported to IT within 24 hours. Employees may be liable for the replacement cost if the loss is due to negligence.",
+    "contexts": [
+      "Lost or stolen laptops must be reported to IT within 24 hours.",
+      "Employees may be liable for replacement cost if loss is due to negligence."
+    ],
+    "ground_truth": "Report it to IT within 24 hours; the employee may be liable if negligent."
+  },
+  {
+    "id": 9,
+    "question": "What is the maternity leave entitlement?",
+    "answer": "Female employees get 26 weeks of paid maternity leave for the first two children.",
+    "contexts": [
+      "Female employees are entitled to 26 weeks of paid maternity leave for the first two children.",
+      "Paternity leave is 2 weeks, to be taken within 3 months of birth."
+    ],
+    "ground_truth": "26 weeks of paid maternity leave for the first two children."
+  },
+  {
+    "id": 10,
+    "question": "What is the office dress code?",
+    "answer": "Business casual is the standard dress code. Casual dress is permitted on Fridays.",
+    "contexts": [
+      "Office hours are 9:30 to 18:30 with a one hour lunch break.",
+      "Business casual is the standard dress code in the office. Casual dress is permitted on Fridays."
+    ],
+    "ground_truth": "Business casual, with casual dress allowed on Fridays."
+  }
+]
